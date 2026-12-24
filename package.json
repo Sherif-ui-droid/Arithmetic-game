@@ -15,10 +15,11 @@
   },
   "dependencies": {
     "@capacitor/android": "^7.4.3",
-    "@capacitor/ios": "^7.4.3",
     "@capacitor/core": "^7.4.3",
+    "@capacitor/ios": "^7.4.3",
     "@capacitor/splash-screen": "^7.0.2",
     "@supabase/supabase-js": "^2.57.4",
+    "@vercel/analytics": "^2.0.1",
     "lucide-react": "^0.468.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"

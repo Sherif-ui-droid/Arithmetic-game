@@ -5,6 +5,7 @@ import {
   Crown, Gamepad2, Medal, RotateCcw, Shield,
   Trophy, Volume2, VolumeX, X, Zap
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import HomeScreen from './components/HomeScreen';
 import GameScreen from './components/GameScreen';
 import { difficulties, modes } from './game/config';
@@ -367,6 +368,7 @@ function App() {
 
   return (
     <div className="app-shell">
+      <Analytics />
       <div className="ambient ambient-one" />
       <div className="ambient ambient-two" />
       <header className="topbar">
